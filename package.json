@@ -1,0 +1,61 @@
+{
+  "name": "voting-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "frontend myvotingfrontend",
+  "homepage": "/",
+  "bugs": {
+    "url": "https://github.com/eakriti/voting-frontend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eakriti/voting-frontend.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "node node_modules/react-scripts/bin/react-scripts.js build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.13.6",
+    "axois": "^0.0.1-security",
+    "bootstrap": "^5.3.8",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "^7.13.1",
+    "react-scripts": "^5.0.1",
+    "web-vitals": "^2.1.4"
+  },
+  "devDependencies": {
+    "jest": "^27.5.1"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+/* Page */
+.results-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+/* List */
+.results-list {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Card */
+.result-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.result-card:hover {
+  transform: scale(1.03);
+}
+
+/* Winner */
+.winner {
+  border: 3px solid gold;
+  background: linear-gradient(135deg, #fff8dc, #fff);
+}
+
+/* Progress bar */
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #eee;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(135deg, #ff7eb3, #ff758c);
+  transition: width 0.5s ease-in-out;
+}

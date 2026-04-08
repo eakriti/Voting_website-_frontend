@@ -1,0 +1,74 @@
+.admin-container {
+  padding: 30px;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  min-height: 100vh;
+  color: #fff;
+  text-align: center;
+}
+
+.admin-form {
+  margin: 20px auto;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.admin-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.admin-form button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #ff7eb3;
+  color: #fff;
+  cursor: pointer;
+}
+
+.admin-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.admin-card {
+  background: #fff;
+  color: #333;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.admin-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.actions button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actions button:first-child {
+  background: #4caf50;
+  color: #fff;
+}
+
+.actions button:last-child {
+  background: red;
+  color: #fff;
+}
